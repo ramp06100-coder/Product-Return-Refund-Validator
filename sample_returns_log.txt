@@ -1,0 +1,5 @@
+APPROVED|101|Bluetooth Headphones|Electronics|2499.00|Refund issued
+REJECTED|102|Cotton T-Shirt|Clothing|799.00|WindowExpired: Return window expired (45 days since purchase, allowed 30)
+REJECTED|103|Basmati Rice 5kg|Grocery|650.00|NonReturnable: Category 'Grocery' does not allow returns
+REJECTED|105|Smart Watch|Electronics|7999.00|ProductUsed: Product 'Smart Watch' has been used
+APPROVED|104|C++ Programming Book|Books|550.00|Refund issued
