@@ -1,0 +1,8 @@
+# Compiled binaries
+return_validator
+return_validator.exe
+*.o
+*.exe
+
+# Generated at runtime
+returns_log.txt
